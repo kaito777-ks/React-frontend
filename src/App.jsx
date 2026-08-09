@@ -4,7 +4,7 @@ import './App.css';
 // タンパク質計算コンポーネントをインポート
 import ProteinCalculator from './ProteinCalculator';
 
-const API_BASE_URL = '/api';
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://springboot-8pve.onrender.com';
 
 // ==========================================
 // 1. ログイン画面
